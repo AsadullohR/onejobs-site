@@ -242,10 +242,11 @@ export const COUNTRIES = [
 export const countryBySlug = (slug) => COUNTRIES.find((c) => c.slug === slug);
 
 // Country names for the employer-only languages. Detailed country pages are written for workers,
-// so in Bulgarian and Montenegrin they show the English text with these local names.
+// so in Bulgarian, Montenegrin and Japanese they show the English text with these local names.
 const LOCAL_NAMES = {
   bg: { BG: ["България", "в България"], ME: ["Черна гора", "в Черна гора"], DE: ["Германия", "в Германия"], TR: ["Турция", "в Турция"], HR: ["Хърватия", "в Хърватия"] },
   me: { BG: ["Bugarska", "u Bugarskoj"], ME: ["Crna Gora", "u Crnoj Gori"], DE: ["Njemačka", "u Njemačkoj"], TR: ["Turska", "u Turskoj"], HR: ["Hrvatska", "u Hrvatskoj"] },
+  ja: { BG: ["ブルガリア", "ブルガリアで"], ME: ["モンテネグロ", "モンテネグロで"], DE: ["ドイツ", "ドイツで"], TR: ["トルコ", "トルコで"], HR: ["クロアチア", "クロアチアで"] },
 };
 
 // Full country text in `lang`, falling back to English with the local name.

@@ -7,6 +7,7 @@ export const LANGS = [
   { code: "me", label: "ME", name: "Crnogorski", locale: "sr-Latn-ME" },
   { code: "ru", label: "RU", name: "Русский", locale: "ru" },
   { code: "uz", label: "UZ", name: "Oʻzbekcha", locale: "uz-Latn" },
+  { code: "ja", label: "JA", name: "日本語", locale: "ja" },
 ];
 export const CODES = LANGS.map((l) => l.code);
 export const STORAGE_KEY = "onejobs-lang";
@@ -65,7 +66,7 @@ export const LangContext = createContext({ lang: FALLBACK });
 
 export const useLang = () => useContext(LangContext);
 
-// Picks the current language from a { en, bg, me, ru, uz } object, falling back to English.
+// Picks the current language from a { en, bg, me, ru, uz, ja } object, falling back to English.
 export const pick = (content, lang) => content[lang] ?? content.en;
 
 export function useT(content) {

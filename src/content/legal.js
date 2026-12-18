@@ -60,4 +60,16 @@ export const legal = {
     bar: "Litsenziyaga ega xususiy bandlik agentligi", barNo: "Litsenziya №", barIssuer: "Vazirlar Mahkamasi huzuridagi Migratsiya agentligi", barLink: "Litsenziyani ochish (PDF) ↗",
     footerLink: "Litsenziya va guvohnoma",
   },
+  ja: {
+    eyebrow: "許可・登録済み",
+    title: "許可証と登記",
+    text: "OneJobsはウズベキスタンで登記された、許可を受けた民間職業紹介事業者です。下記の各書類は公式QRコード付きの原本と、公証人認証済みの英訳です。",
+    licenceTitle: "国外職業紹介の許可証",
+    licenceNo: "許可番号", registry: "登録番号", issuedBy: "発行機関", issuer: "ウズベキスタン共和国 内閣付属移民庁", valid: "有効期間", validValue: (d) => `${d}から無期限`,
+    regTitle: "国家登記証明書",
+    company: "会社名", tin: "納税者番号（TIN）", registered: "登記日", address: "所在地",
+    bar: "許可を受けた民間職業紹介事業者", barNo: "許可番号", barIssuer: "ウズベキスタン共和国 内閣付属移民庁", barLink: "許可証を見る（PDF）↗",
+    view: "PDFを見る（原本＋英訳）↗",
+    footerLink: "許可証と登記",
+  },
 };

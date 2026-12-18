@@ -134,4 +134,30 @@ export const common = {
     notFound: { title: "Sahifa topilmadi", text: "Siz izlagan sahifa mavjud emas yoki koʻchirilgan.", back: "Bosh sahifaga" },
     applyingFor: "Vakansiya:", clear: "Olib tashlash",
   },
+  ja: {
+    nav: { home: "ホーム", employers: "企業の皆様へ", agencies: "人材紹介会社の皆様へ", countries: "派遣先の国", jobseekers: "求職者の方へ", contact: "お問い合わせ", cta: "人材を依頼する →", menuOpen: "メニューを開く", menuClose: "メニューを閉じる", language: "言語" },
+    footer: {
+      blurb: "ウズベキスタンから、審査済みで書類の整った人材をヨーロッパの企業へ。許可を受けた人材紹介会社です。",
+      company: "会社情報", services: "紹介できる人材", countries: "派遣先の国", contact: "お問い合わせ", faq: "よくある質問",
+      serviceLinks: ["建設作業員", "ホテル・レストランスタッフ", "農業作業員", "ドライバー・重機オペレーター"],
+      rights: "All rights reserved.", consult: "人材を依頼する", hours: "月〜土 9:00〜21:00（UTC+5）",
+      address: "ウズベキスタン・アンディジャン", licence: "許可番号", whatsapp: "WhatsApp（企業向け）",
+    },
+    form: { sending: "送信中…", error: "送信できませんでした。WhatsAppまたはお電話でご連絡ください。", honeypot: "この欄は入力しないでください：" },
+    whatsapp: { prefer: "WhatsAppをご希望ですか？", faster: "WhatsAppならすぐに対応します：", talk: "WhatsAppで相談する", employerMsg: "OneJobsご担当者様、人材採用について相談したい企業の者です。", agencyMsg: "OneJobsご担当者様、人材紹介会社の者です。提携について相談させてください。" },
+    vacancies: {
+      eyebrow: "最新の求人", title: "新着求人", follow: "Telegramでフォロー ↗", all: "すべての求人 →",
+      location: "勤務地", start: "開始時期", openings: "募集人数", schedule: "勤務時間", requirements: "応募条件",
+      apply: "応募する →", details: "詳細を見る ↗", loadError: "現在、求人情報を読み込めません。", none: "現在、公開中の求人はありません。", seeChannel: "Telegramチャンネルを見る ↗",
+    },
+    stories: {
+      eyebrow: "実績", title: "本物のビザ、本物の人たち。",
+      videoEyebrow: "動画", videoTitle: "働く本人たちの声", moreYoutube: "YouTubeでもっと見る ↗", play: "再生",
+      visaEyebrow: "取得した就労ビザ", visaTitle: "当社の人材が最近取得したビザ", allTelegram: "Telegramですべて見る ↗", visaAlt: "取得したビザ", close: "閉じる",
+    },
+    seekers: { text: "海外での仕事をお探しですか？", link: "求職者向けページへ →" },
+    thanks: { title: "ありがとうございます。ご依頼を受け付けました。", text: "OneJobsの担当者より追ってご連絡いたします。お急ぎの場合はお電話ください：", back: "ホームに戻る" },
+    notFound: { title: "ページが見つかりません", text: "お探しのページは存在しないか、移動しました。", back: "ホームに戻る" },
+    applyingFor: "応募先：", clear: "クリア",
+  },
 };

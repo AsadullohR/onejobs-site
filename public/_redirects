@@ -6,6 +6,7 @@
 /  /me/  302!  Language=me,cnr,sr,hr,bs
 /  /ru/  302!  Language=ru
 /  /uz/  302!  Language=uz
+/  /ja/  302!  Language=ja
 
 # Everything else: pre-rendered pages are served as files; anything else falls back to the app,
 # which redirects old links without a language (e.g. /jobseekers) to the visitor's language.
