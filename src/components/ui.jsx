@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { useNetlifyForm } from "./useNetlifyForm";
 import { SITE } from "../site";
-import { useT } from "../i18n/lang";
+import { useT, useLocalePath } from "../i18n/lang";
 import { common } from "../content/common";
+import { privacy } from "../content/privacy";
 
 // Fades children in the first time they scroll into view.
 export function Reveal({ as = "div", className = "", delay = 0, fromLeft = false, style, children, ...rest }) {
@@ -116,7 +118,19 @@ export function Faq({ items }) {
   );
 }
 
-export function NetlifyForm({ name, className, children, submitLabel, submitClass = "btn btn-accent btn-block", footer }) {
+// Link to the privacy policy, shown under every form. `note` is an optional sentence before it.
+export function FormPrivacy({ note, className = "" }) {
+  const lp = useLocalePath();
+  const link = useT(privacy).link;
+  return (
+    <p className={`form-privacy ${className}`}>
+      {note && `${note} `}
+      <Link to={lp("/privacy")}>{link}</Link>
+    </p>
+  );
+}
+
+export function NetlifyForm({ name, className, children, submitLabel, submitClass = "btn btn-accent btn-block", footer = <FormPrivacy /> }) {
   const { onSubmit, status } = useNetlifyForm(name);
   const t = useT(common).form;
   return (

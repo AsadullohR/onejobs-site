@@ -9,6 +9,7 @@ import Agencies from "./pages/Agencies";
 import Countries from "./pages/Countries";
 import Country from "./pages/Country";
 import ThankYou from "./pages/ThankYou";
+import LegalPage from "./pages/LegalPage";
 import NotFound from "./pages/NotFound";
 
 // Sends paths without a language (/, /jobseekers, old Telegram links) to the visitor's language.
@@ -31,6 +32,8 @@ function LangRoute() {
           <Route path="countries" element={<Countries />} />
           <Route path="countries/:slug" element={<Country />} />
           <Route path="thank-you" element={<ThankYou />} />
+          <Route path="privacy" element={<LegalPage doc="privacy" key="privacy" />} />
+          <Route path="terms" element={<LegalPage doc="terms" key="terms" />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

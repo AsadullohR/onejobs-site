@@ -26,6 +26,20 @@ export const seo = {
     ru: { title: "Партнёрство для кадровых агентств | OneJobs", description: "Обмен заявками, передача кандидатов или white-label подбор из Узбекистана. Модели сотрудничества для лицензированных агентств." },
     uz: { title: "Rekruting agentliklari uchun hamkorlik | OneJobs", description: "Buyurtmalar almashinuvi, nomzodlarni yuborish yoki Oʻzbekistondan rekrutingni oʻz brendingiz ostida. Litsenziyali agentliklar uchun." },
   },
+  privacy: {
+    en: { title: "Privacy Policy | OneJobs", description: "What personal data OneJobs collects through onegroup.uz, why, who we share it with, how long we keep it, and your rights." },
+    bg: { title: "Политика за поверителност | OneJobs", description: "Какви лични данни събира OneJobs чрез onegroup.uz, защо, с кого ги споделяме, колко дълго ги пазим и какви са вашите права." },
+    me: { title: "Politika privatnosti | OneJobs", description: "Koje lične podatke OneJobs prikuplja putem onegroup.uz, zašto, s kim ih dijelimo, koliko ih čuvamo i koja su vaša prava." },
+    ru: { title: "Политика конфиденциальности | OneJobs", description: "Какие персональные данные OneJobs собирает через onegroup.uz, зачем, кому передаёт, сколько хранит и какие у вас права." },
+    uz: { title: "Maxfiylik siyosati | OneJobs", description: "OneJobs onegroup.uz orqali qanday shaxsiy maʼlumotlarni yigʻadi, nima uchun, kimga beradi, qancha saqlaydi va huquqlaringiz." },
+  },
+  terms: {
+    en: { title: "Terms of Use | OneJobs", description: "Terms for using onegroup.uz: what the site is for, vacancies, fees and safety, your responsibilities, and applicable law." },
+    bg: { title: "Условия за ползване | OneJobs", description: "Условия за ползване на onegroup.uz: предназначение на сайта, обяви, такси и безопасност, вашите задължения и приложимо право." },
+    me: { title: "Uslovi korišćenja | OneJobs", description: "Uslovi korišćenja sajta onegroup.uz: namjena sajta, oglasi, naknade i bezbjednost, vaše obaveze i mjerodavno pravo." },
+    ru: { title: "Условия использования | OneJobs", description: "Условия использования onegroup.uz: назначение сайта, вакансии, оплата и безопасность, ваши обязанности и применимое право." },
+    uz: { title: "Foydalanish shartlari | OneJobs", description: "onegroup.uz saytidan foydalanish shartlari: sayt maqsadi, vakansiyalar, toʻlov va xavfsizlik, majburiyatlaringiz va qoʻllaniladigan huquq." },
+  },
   jobseekers: {
     en: { title: "Jobs Abroad for Workers from Uzbekistan | OneJobs", description: "Official jobs in Bulgaria, Montenegro, Germany, Turkey, and Croatia. Current vacancies, documents, visa, and travel support." },
     ru: { title: "Работа за рубежом для граждан Узбекистана | OneJobs", description: "Официальная работа в Болгарии, Черногории, Германии, Турции и Хорватии. Актуальные вакансии, документы, визы и дорога." },

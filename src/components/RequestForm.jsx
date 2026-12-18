@@ -1,5 +1,5 @@
 import { useSearchParams } from "react-router-dom";
-import { NetlifyForm, Field, WhatsAppB2B } from "./ui";
+import { NetlifyForm, Field, WhatsAppB2B, FormPrivacy } from "./ui";
 import { useLang, useT } from "../i18n/lang";
 import { request, SECTOR_VALUES } from "../content/request";
 import { common } from "../content/common";
@@ -34,7 +34,7 @@ export default function RequestForm({ eyebrow, title, text, className = "bg-soft
           className="light-form"
           submitLabel={t.submit}
           submitClass="btn btn-primary btn-block span-2"
-          footer={<p className="form-privacy span-2">{t.privacy}</p>}
+          footer={<FormPrivacy note={t.privacy} className="span-2" />}
         >
           <Field label={t.company} name="company" required autoComplete="organization" />
           <Field label={t.contact} name="contact" required autoComplete="name" />

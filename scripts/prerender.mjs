@@ -30,6 +30,8 @@ const pages = [
   { key: "home", path: "", langs: EMPLOYER_LANGS },
   { key: "employers", path: "employers", langs: EMPLOYER_LANGS },
   { key: "agencies", path: "agencies", langs: EMPLOYER_LANGS },
+  { key: "privacy", path: "privacy", langs: EMPLOYER_LANGS },
+  { key: "terms", path: "terms", langs: EMPLOYER_LANGS },
   { key: "jobseekers", path: "jobseekers", langs: WORKER_LANGS },
   { key: "countries", path: "countries", langs: WORKER_LANGS },
   ...COUNTRIES.map((c) => ({ key: "country", path: `countries/${c.slug}`, langs: WORKER_LANGS, country: c })),
