@@ -38,4 +38,11 @@ export const request = {
     details: "Maosh, turar joy va boshqa tafsilotlar", detailsPh: "Sof maosh, ish vaqti, turar joy, til talablari…",
     submit: "Ishchi soʻrash →", privacy: "Maʼlumotlaringizdan faqat shu arizaga javob berish uchun foydalanamiz.",
   },
+  ja: {
+    company: "会社名", contact: "ご担当者名", email: "メールまたはWhatsApp", country: "勤務国", countryPh: "例：ブルガリア",
+    sector: "分野", sectorPh: "分野を選択…", sectors: ["建設", "ホテル・レストラン", "農業", "ドライバー・重機", "その他"],
+    roles: "職種と人数", rolesPh: "例：タイル工10名、作業補助5名", start: "開始時期", startPh: "例：2027年3月",
+    details: "給与・住居などの条件", detailsPh: "手取り給与、勤務時間、住居、必要な言語…",
+    submit: "人材を依頼する →", privacy: "ご入力いただいた情報は、このご依頼への回答にのみ使用します。",
+  },
 };

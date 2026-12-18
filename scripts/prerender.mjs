@@ -19,9 +19,9 @@ const { FACTS } = await load("src/content/facts.js");
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf8");
 const ALL = LANGS.map((l) => l.code);
 const localeOf = (lang) => LANGS.find((l) => l.code === lang).locale;
-const ogLocale = { en: "en_GB", bg: "bg_BG", me: "sr_ME", ru: "ru_RU", uz: "uz_UZ" };
+const ogLocale = { en: "en_GB", bg: "bg_BG", me: "sr_ME", ru: "ru_RU", uz: "uz_UZ", ja: "ja_JP" };
 // hreflang uses ISO 639-1 language (+ region) codes, which is what Google reads.
-const hreflang = { en: "en", bg: "bg", me: "sr-ME", ru: "ru", uz: "uz" };
+const hreflang = { en: "en", bg: "bg", me: "sr-ME", ru: "ru", uz: "uz", ja: "ja" };
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 // Trailing slash: Netlify serves pre-rendered pages as folders and redirects /bg to /bg/.
 const url = (lang, p) => `${SITE_URL}/${lang}/${p ? `${p}/` : ""}`;

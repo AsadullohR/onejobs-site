@@ -37,10 +37,11 @@ YouTube's public feed is used, so no API key is needed. Videos load only when a 
 ## Languages and addresses
 
 Every page lives under a language prefix: `/en`, `/bg` (Bulgarian), `/me` (Montenegrin, Latin),
-`/ru`, `/uz`. Employer pages (home, employers, agencies) are translated into all five; worker
-pages (jobseekers, countries) exist in en/ru/uz and show English under `/bg` and `/me`.
+`/ru`, `/uz`, `/ja` (Japanese). Employer pages (home, employers, agencies, privacy, terms) are
+translated into all six; worker pages (jobseekers, countries) exist in en/ru/uz and show English
+under `/bg`, `/me` and `/ja`.
 
-- Text lives in `src/content/*.js` as `{ en, bg, me, ru, uz }` objects; English is the fallback.
+- Text lives in `src/content/*.js` as `{ en, bg, me, ru, uz, ja }` objects; English is the fallback.
 - The bare domain and old links without a language (e.g. `/jobseekers`) go to the visitor's
   language: `public/_redirects` does it on Netlify (browser language or the `nf_lang` cookie the
   language switch sets), and the app does it as a fallback.

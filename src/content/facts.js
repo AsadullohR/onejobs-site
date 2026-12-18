@@ -28,6 +28,7 @@ export const FACTS = {
       me: "Zadovoljni smo saradnjom sa OneJobs-om — brzi su i uvijek dostupni.",
       ru: "Мы довольны работой с OneJobs — они быстрые и отзывчивые.",
       uz: "OneJobs bilan ishlashdan mamnunmiz — ular tezkor va doim aloqada.",
+      ja: "OneJobsとの取引に満足しています。対応が早く、いつも迅速に応えてくれます。",
     },
     name: "IDA Group D.o.o.",
     role: "",
