@@ -8,6 +8,8 @@ import { common } from "../content/common";
 import { COUNTRIES, countryText } from "../content/countries";
 import { FACTS } from "../content/facts";
 import { legal } from "../content/legal";
+import { privacy } from "../content/privacy";
+import { terms } from "../content/terms";
 
 // Scroll to the #hash target after navigation, or to the top on a new page.
 function useScrollOnNavigate() {
@@ -135,6 +137,7 @@ function Footer() {
   const lp = useLocalePath();
   const c = useT(common);
   const f = c.footer;
+  const legalLinks = { privacy: useT(privacy).link, terms: useT(terms).link };
   return (
     <>
       <LicenceBar />
@@ -182,7 +185,11 @@ function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} {SITE.name}. {f.rights}</span>
-          <Link to={lp("/#request")} style={{ color: "rgba(255,255,255,0.4)" }}>{f.consult}</Link>
+          <span className="footer-legal">
+            <Link to={lp("/privacy")}>{legalLinks.privacy}</Link>
+            <Link to={lp("/terms")}>{legalLinks.terms}</Link>
+            <Link to={lp("/#request")}>{f.consult}</Link>
+          </span>
         </div>
       </footer>
     </>
